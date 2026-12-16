@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Paola Fernandez
 
-<!--
-**APao-dev/APao-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Software Developer | Frontend & Full Stack**
 
-Here are some ideas to get you started:
+Based in Zurich, Switzerland
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+Software developer with hands-on experience in frontend and backend development through individual and collaborative projects.
+
+My professional background in education and industrial production has strengthened my analytical thinking, problem-solving and teamwork skills.
+
+Currently seeking junior software development opportunities in Switzerland.
+
+### Technical Skills
+
+- **Languages:** JavaScript, Python, HTML5, CSS3
+- **Frontend:** React.js, Redux
+- **Backend:** Node.js, Express.js, Django
+- **Databases:** PostgreSQL, MongoDB, MySQL
+- **Tools:** Git, GitHub, REST APIs
+- **Methodologies:** Agile, Scrum
+
+### Selected Projects
+
+- [E-commerce Website](https://github.com/APao-dev/disclosureinc)
+- [Logistics Application](https://github.com/APao-dev/LogisticaDjango)
+- [Product Data Analysis](https://github.com/APao-dev/data-analysis-productos)
+- [Web Scraping](https://github.com/APao-dev/scraping)
+- [REST API](https://github.com/APao-dev/rest-server)
+
+### Languages
+
+- Spanish: Native
+- English: B1 - Intermediate
+- German: A1 - Currently learning
+
+### Connect with Me
+
+[LinkedIn](https://linkedin.com/in/a-paola-fernandez)
