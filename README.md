@@ -1,4 +1,4 @@
-# Hi, I'm Paola Fernandez
+# Hi, I'm Paola Fernandez Sommer
 
 **Junior Software Developer | Frontend & Full Stack**
 
